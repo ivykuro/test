@@ -1,0 +1,14 @@
+C:\Users\дарья\source\repos\test\demo-main\demo\demo\bin\Debug\demo.exe.config
+C:\Users\дарья\source\repos\test\demo-main\demo\demo\bin\Debug\demo.exe
+C:\Users\дарья\source\repos\test\demo-main\demo\demo\bin\Debug\demo.pdb
+C:\Users\дарья\source\repos\test\demo-main\demo\demo\obj\Debug\shoes.csproj.AssemblyReference.cache
+C:\Users\дарья\source\repos\test\demo-main\demo\demo\obj\Debug\demo.MyForms.addTovarr.resources
+C:\Users\дарья\source\repos\test\demo-main\demo\demo\obj\Debug\demo.allTovar.resources
+C:\Users\дарья\source\repos\test\demo-main\demo\demo\obj\Debug\demo.avtorization.resources
+C:\Users\дарья\source\repos\test\demo-main\demo\demo\obj\Debug\demo.MyForms.ucTovar.resources
+C:\Users\дарья\source\repos\test\demo-main\demo\demo\obj\Debug\demo.Properties.Resources.resources
+C:\Users\дарья\source\repos\test\demo-main\demo\demo\obj\Debug\shoes.csproj.GenerateResource.cache
+C:\Users\дарья\source\repos\test\demo-main\demo\demo\obj\Debug\shoes.csproj.CoreCompileInputs.cache
+C:\Users\дарья\source\repos\test\demo-main\demo\demo\obj\Debug\shoes.csproj.Up2Date
+C:\Users\дарья\source\repos\test\demo-main\demo\demo\obj\Debug\demo.exe
+C:\Users\дарья\source\repos\test\demo-main\demo\demo\obj\Debug\demo.pdb
